@@ -1,0 +1,12 @@
+# Evidence images and archives
+*.zip
+*.mem
+*.raw
+
+# Triage output directories
+output*/
+output_*/
+
+# OS files
+.DS_Store
+Thumbs.db
